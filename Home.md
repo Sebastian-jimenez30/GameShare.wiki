@@ -17,7 +17,7 @@ GameRent is an e-commerce platform for video games that allows users to buy or r
 
 
 ### Additional Pages
-- [Derivelables](https://github.com/Sebastian-jimenez30/GameRent/wiki/Derivelables)
+- [Deliverables](https://github.com/Sebastian-jimenez30/GameRent/wiki/Derivelables)
 
 - [Interesting Functionalities](https://github.com/Sebastian-jimenez30/GameRent/wiki/Interesting-functionalities)
 

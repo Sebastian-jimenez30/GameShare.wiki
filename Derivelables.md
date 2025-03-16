@@ -40,7 +40,6 @@ The GameRent project will include the following functionalities and services:
 
 The following class diagram represents the domain structure of the GameRent application. It includes the main classes related to users, transactions, and games, showing their attributes, methods, and relationships.
 
-### Class Diagram
 
 ```mermaid
 classDiagram

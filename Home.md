@@ -3,7 +3,7 @@ Welcome to the GameRent wiki!
 </h1>
 
 <div align="center"> 
-<img src = "https://github.com/user-attachments/assets/a506d6ed-6eea-4b88-a8d7-f92b1520541d" alt = "logo" width = 500 style="fill: blue; stroke: green;"/>
+<img src = "https://github.com/user-attachments/assets/a506d6ed-6eea-4b88-a8d7-f92b1520541d" alt = "logo" width = 250 style="fill: blue; stroke: green;"/>
 
 
 <br/>
@@ -17,15 +17,12 @@ GameRent is an e-commerce platform for video games that allows users to buy or r
 
 
 ### Additional Pages
-- [Customer agreements](https://github.com/kristianrpo/TikTrack/wiki/Customer-agreements)
+- [Derivelables](https://github.com/Sebastian-jimenez30/GameRent/wiki/Derivelables)
 
-- [Development Workflow](https://github.com/kristianrpo/TikTrack/wiki/Development-Workflow)
+- [Interesting Functionalities](https://github.com/Sebastian-jimenez30/GameRent/wiki/Interesting-functionalities)
 
-- [Sprint Retrospective](https://github.com/kristianrpo/TikTrack/wiki/Sprint-Retrospective)
+- [Programming Rules](https://github.com/Sebastian-jimenez30/GameRent/wiki/Programming-rules)
 
-- [Weeklys](https://github.com/kristianrpo/TikTrack/wiki/Weeklys)
-
-- [Deliverable #1](https://github.com/kristianrpo/TikTrack/wiki/Deliverable-%231)
 
 [1]: https://github.com/Sebastian-jimenez30
 [2]: https://github.com/Sebastian-jimenez30

@@ -1,4 +1,4 @@
-# **Programming Rules for GameRent in Django**
+
 
 This section establishes the essential programming rules to be followed in the GameRent project in Django. These rules ensure that the code remains clean, consistent, and maintainable.
 

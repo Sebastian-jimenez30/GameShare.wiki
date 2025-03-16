@@ -1,9 +1,9 @@
 # Deliverable #1
 
-## 1. Team Logo (Combination Mark)
+## 1. Team Logo
 ![2uNn7oj9Y6fAiJDPLgHpWJ3gT5y](https://github.com/user-attachments/assets/f20f335a-e087-47dd-b06f-ae3f10b7ba2a)
 
-## 2. Definitive Verbal Model
+## 2. Verbal Model
 
 
 

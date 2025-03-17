@@ -122,4 +122,58 @@ classDiagram
         +string recommendation_reason
         +generate_recommendation(Customer customer)
     }
+```
+
+## 4. Arquitecture diagram
+
+### GameRent Architecture Diagram
+
+```mermaid
+graph TD;
+    subgraph Client [Frontend - Client]
+        UI["📱 UI (HTML, CSS, JS)"]
+        API_Request["🔄 API Requests"]
+    end
+
+    subgraph Server [Backend - Django]
+        subgraph Apps [📦 Django Applications]
+            Games[🎮 Games App] 
+            Users[👤 Users App] 
+            Transactions[💳 Transactions App]
+        end
+
+        subgraph Layers [🛠️ Application Layers]
+            Views["🌐 Views (Controllers)"]
+            Serializers["🔄 Serializers (DRF)"]
+            Services["⚙️ Services"]
+            Repositories["🗄️ Repositories"]
+            Interfaces["🔌 Interfaces"]
+        end
+    end
+
+    subgraph Database [🗄️ Database - MySQL]
+        GamesDB["🎮 Games Table"]
+        UsersDB["👤 Users Table"]
+        TransactionsDB["💳 Transactions Table"]
+    end
+
+    subgraph Authentication [🔐 Authentication]
+        DjangoAuth["🔑 Django Auth"]
+        JWT["🔐 JWT Tokens"]
+    end
+
+    UI -->|Sends Requests| API_Request
+    API_Request -->|Django Rest Framework| Views
+    Views -->|Serialization| Serializers
+    Views -->|Calls| Services
+    Services -->|Uses| Repositories
+    Services -->|Implements| Interfaces
+    Repositories -->|Queries| Database
+
+    DjangoAuth -->|User Management| Users
+    JWT -->|Token Generation| DjangoAuth
+
+    Games -->|Game Management| GamesDB
+    Users -->|User Management| UsersDB
+    Transactions -->|Payment Records| TransactionsDB
 

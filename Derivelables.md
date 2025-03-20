@@ -7,13 +7,13 @@
 
 
 
-### Project: GameRent - Video Game E-commerce Platform
+### Project: GameShare - Video Game E-commerce Platform
 
 #### 2.1. Project Description
-GameRent is an e-commerce platform designed for the flexible purchase and rental of digital video games. Its main innovation is allowing users to rent titles by hours or days, providing the opportunity to play without the need to acquire the games permanently. Additionally, it incorporates a shared rental system with friends and a recommendation engine based on the client's hardware capacity, optimizing the gaming experience and ensuring the title's compatibility with the user's equipment.
+GameShare is an e-commerce platform designed for the flexible purchase and rental of digital video games. Its main innovation is allowing users to rent titles by hours or days, providing the opportunity to play without the need to acquire the games permanently. Additionally, it incorporates a shared rental system with friends and a recommendation engine based on the client's hardware capacity, optimizing the gaming experience and ensuring the title's compatibility with the user's equipment.
 
 #### 2.2. Project Scope
-The GameRent project will include the following functionalities and services:
+The GameShare project will include the following functionalities and services:
 
 - **Purchase and Rental of Video Games**: Users can choose between permanent purchase or rental by hourly or daily slots.
 - **Shared Rental**: Players can share their rental with friends, splitting the cost and enjoying it together.
@@ -38,7 +38,7 @@ The GameRent project will include the following functionalities and services:
 
 ## 3. Class Diagram
 
-The following class diagram represents the domain structure of the GameRent application. It includes the main classes related to users, transactions, and games, showing their attributes, methods, and relationships.
+The following class diagram represents the domain structure of the GameShare application. It includes the main classes related to users, transactions, and games, showing their attributes, methods, and relationships.
 
 
 ```mermaid
@@ -129,10 +129,10 @@ classDiagram
 
 
 
-### GameRent Project Architecture: Detailed Explanation
+### GameShare Project Architecture: Detailed Explanation
 
 ### 4.1. **General Overview**
-The **GameRent** project follows a modular architecture pattern. The application is divided into multiple **Django apps**, each of which encapsulates a specific area of functionality such as user management, game catalog, transaction handling, and shared rental functionalities. The system makes use of the **Repository**, **Service**, and **Interface** patterns to separate the concerns of data access, business logic, and user interface, making the codebase more maintainable, scalable, and easier to test.
+The **GameShare** project follows a modular architecture pattern. The application is divided into multiple **Django apps**, each of which encapsulates a specific area of functionality such as user management, game catalog, transaction handling, and shared rental functionalities. The system makes use of the **Repository**, **Service**, and **Interface** patterns to separate the concerns of data access, business logic, and user interface, making the codebase more maintainable, scalable, and easier to test.
 
 ## 4.2. **Django Apps Structure**
 Each **Django app** is responsible for a specific domain of functionality. Below is a description of each app, its purpose, and how it fits into the overall architecture.
@@ -249,10 +249,10 @@ Each **Django app** is responsible for a specific domain of functionality. Below
 
 
 ## Conclusion
-The **GameRent** project follows a well-structured, modular architecture that ensures scalability, maintainability, and ease of testing. The separation of concerns through Django apps, repositories, services, and interfaces, along with the use of TailwindCSS for styling, creates a solid foundation for building and maintaining a robust web application.
+The **GameShare** project follows a well-structured, modular architecture that ensures scalability, maintainability, and ease of testing. The separation of concerns through Django apps, repositories, services, and interfaces, along with the use of TailwindCSS for styling, creates a solid foundation for building and maintaining a robust web application.
 
 
-### GameRent Architecture Diagram
+### GameShare Architecture Diagram
 
 ```mermaid
 graph TD;

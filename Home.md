@@ -1,5 +1,5 @@
 <h1 align = "center">
-Welcome to the GameRent wiki!
+Welcome to the GameShare wiki!
 </h1>
 
 <div align="center"> 
@@ -11,17 +11,17 @@ Welcome to the GameRent wiki!
 
 
 
-GameRent is an e-commerce platform for video games that allows users to buy or rent digital titles flexibly. It offers a rental service by hours or days, allowing players to enjoy their favorite titles without needing to purchase them completely. The project was developed by: [Anderson Jimenez][1], [Juan Miguel][2], [Juan David Zapata][3]. 
+GameShare is an e-commerce platform for video games that allows users to buy or rent digital titles flexibly. It offers a rental service by hours or days, allowing players to enjoy their favorite titles without needing to purchase them completely. The project was developed by: [Anderson Jimenez][1], [Juan Miguel][2], [Juan David Zapata][3]. 
 
 </div>
 
 
 ### Additional Pages
-- [Deliverables](https://github.com/Sebastian-jimenez30/GameRent/wiki/Derivelables)
+- [Deliverables](https://github.com/Sebastian-jimenez30/GameShare/wiki/Derivelables)
 
-- [Interesting Functionalities](https://github.com/Sebastian-jimenez30/GameRent/wiki/Interesting-functionalities)
+- [Interesting Functionalities](https://github.com/Sebastian-jimenez30/GameShare/wiki/Interesting-functionalities)
 
-- [Programming Rules](https://github.com/Sebastian-jimenez30/GameRent/wiki/Programming-rules)
+- [Programming Rules](https://github.com/Sebastian-jimenez30/GameShare/wiki/Programming-rules)
 
 
 [1]: https://github.com/Sebastian-jimenez30

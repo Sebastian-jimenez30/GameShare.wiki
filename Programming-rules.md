@@ -1,6 +1,6 @@
 
 
-This section establishes the essential programming rules to be followed in the GameRent project in Django. These rules ensure that the code remains clean, consistent, and maintainable.
+This section establishes the essential programming rules to be followed in the GameShare project in Django. These rules ensure that the code remains clean, consistent, and maintainable.
 
 The rules are divided into categories based on different aspects of the project, including models, views, controllers, routes, and migrations. All developers must follow these guidelines to ensure consistency in the project's architecture.
 
@@ -66,4 +66,4 @@ If a commit does not follow these rules, it may be rejected until it meets the e
 
 ---
 
-By following these rules, we ensure that the development of the GameRent project remains structured, efficient, and maintainable.
+By following these rules, we ensure that the development of the GameShare project remains structured, efficient, and maintainable.

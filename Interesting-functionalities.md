@@ -1,6 +1,6 @@
 
 
-This section details the four unique functionalities that differentiate **GameRent** from traditional game rental platforms. These features add value to users by improving their experience and usability.
+This section details the four unique functionalities that differentiate **GameShare** from traditional game rental platforms. These features add value to users by improving their experience and usability.
 
 ---
 

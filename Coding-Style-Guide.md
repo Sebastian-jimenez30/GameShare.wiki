@@ -1,5 +1,5 @@
 
-# GameRent Coding Style Guide
+# GameShare Coding Style Guide
 
 ## 1. General Conventions
    - **Language**: Python will be used for backend logic and HTML/CSS/JavaScript for frontend.

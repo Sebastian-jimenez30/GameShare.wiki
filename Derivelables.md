@@ -1,11 +1,9 @@
 # Deliverable #1
 
 ## 1. Team Logo
-![2uNn7oj9Y6fAiJDPLgHpWJ3gT5y](https://github.com/user-attachments/assets/f20f335a-e087-47dd-b06f-ae3f10b7ba2a)
+![2uNn7oj9Y6fAiJDPLgHpWJ3gT5y](https://github.com/user-attachments/assets/bd21bc3b-10d6-41f6-8916-71157559eda9)
 
 ## 2. Verbal Model
-
-
 
 ### Project: GameShare - Video Game E-commerce Platform
 

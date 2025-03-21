@@ -3,7 +3,7 @@ Welcome to the GameShare wiki!
 </h1>
 
 <div align="center"> 
-<img src = "https://github.com/user-attachments/assets/a506d6ed-6eea-4b88-a8d7-f92b1520541d" alt = "logo" width = 250 style="fill: blue; stroke: green;"/>
+<img src = "https://github.com/user-attachments/assets/4e8777db-7bd1-4890-a0ab-793ac6246810" alt = "logo" width = 250 style="fill: blue; stroke: green;"/>
 
 
 <br/>
